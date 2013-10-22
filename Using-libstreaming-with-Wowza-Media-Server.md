@@ -107,7 +107,7 @@ You can also choose to disable user authentication to publish a stream. To do th
 <PublishMethod>digest</PublishMethod>
 ```
 
-**Note: as of libstreaming 3.0, only digest authentication is the onlys authentication scheme supported by the RTSP client.**
+**Note: as of libstreaming 3.0, digest authentication is the only authentication scheme supported by the RTSP client.**
 
 ### 3 - Restart your Wowza Media Server
 
