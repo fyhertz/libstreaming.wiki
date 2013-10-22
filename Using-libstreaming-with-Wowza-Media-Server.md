@@ -10,11 +10,11 @@ The app [example 3](https://github.com/fyhertz/libstreaming-examples#example-3),
 
 ## Prerequisites
 
-* You will need a fresh install of a Wowza Media Server, this tutorial won't cover the installation of the Wowza Media Server, but don't worry, folks at Wowza have written pretty [detailled tutorials about that](http://www.wowza.com/forums/content.php?217-Quick-Start-Guide). 
-* You will also need an HTTP server like Apache 2, it will serve a page containing the flash player that will play the stream.
+* A fresh install of a Wowza Media Server. This tutorial won't cover the installation of the Wowza Media Server, but don't worry, folks at Wowza have written pretty [detailled tutorials about that](http://www.wowza.com/forums/content.php?217-Quick-Start-Guide). 
+* An HTTP server like Apache 2, it will serve a page containing the flash player that will play the stream.
 * Those two servers should obviously be accessible from the web, and could be running on the same computer.
 * Some basic knowledge about how to build an Android app. You will need the Android SDK of the API level 18, and the [ADT (Android Developer Tools)](http://developer.android.com/sdk/index.html) (adb, the SDK manager, etc.). 
-* An Android powered device running at least Android 4 (Ice Cream Sandwich, api level 14).
+* An Android powered device running at least Android 4 (Ice Cream Sandwich, API level 14).
 
 # Four steps to use the example 3 with Wowza
 
@@ -52,31 +52,31 @@ adb install bin/MainActivity-debug.apk
 
 *As of october 21th of 2013, the latest release of Wowza is the version 3.6.2, I assume that your are using this version of Wowza, or a more recent one. If something in this tutorial has become obsolete, do not hesitate to inform me.*
 
-*I will assume here that you are working on Linux, and more specifically on Ubuntu/Debian, if you are working on another OS is that your install folder location may be different.*
+*I will assume here that you are working on Linux, and more specifically on Ubuntu/Debian, if you are working on another OS, your install folder location may be different.*
 
-### 1 - Create the live Wowza application
+### 1 - Create a Wowza *application*
 
-First, we need to create a Wowza application that we will call **live**, we are actually going to install one of the sample application presented [here](http://www.wowza.com/forums/content.php?38). To do that, **start by creating a folder called live in your [install-dir]/applications folder**:
+First, we need to create a Wowza *application* that we will call **live**. We are actually going to install one of the sample applications presented [here](http://www.wowza.com/forums/content.php?38). To do that, **start by creating a folder called "live" in your [install-dir]/applications folder**:
 
 ```bash
 cd /usr/local/WowzaMediaServer/applications
 sudo mkdir live
 ```
 
-Then, download and copy [this file](http://www.wowza.com/downloads/tutorials/live/Application.xml) in the live directory, on most linux distribution, you can simply type this:
+Then, download and copy [this file](http://www.wowza.com/downloads/tutorials/live/Application.xml) in the "live" directory. On most Linux distributions, you can simply do that:
 
 ```bash
 cd live
 sudo wget http://www.wowza.com/downloads/tutorials/live/Application.xml
 ```
 
-*Note: if you have configured Wowza to not run as root (and you should have), make sure that the live folder and the Application.xml file are accessible from the proper user.*
+*Note: if you have configured Wowza to not run as root (and you should have), make sure that the live folder and the `Application.xml` file are accessible from the proper user.*
 
 ### 2 - Set a password for the RTSP server of Wowza
 
 The RTSP server of Wowza can be configured to requiere user authentication, by default, it is configured to requiere user authentication to publish a stream but not to play one. The example 3 will need this login and password pair to successfully stream to Wowza. That is why you have to add one in the [install-dir]/conf/admin.password file.
 
-You can also choose to disable user authentication to publish a stream, to do that replace **digest** with **none** in your live/Application.xml in this field:
+You can also choose to disable user authentication to publish a stream, to do that replace **digest** with **none** in your `live/Application.xml` in this field:
 
 ```xml
 <PublishMethod>digest</PublishMethod>
@@ -97,7 +97,7 @@ sudo service WowzaMediaServer restart
 ## Step 3 - Streaming to the Wowza Media Server
 
 Start the app called "example3" on your phone. Normally, you should see the video from the front camera of the phoneas soon as the app starts. 
-Fill the field login and password with the username and password you choose and wrote in the publish.password file.
+Fill the field login and password with the username and password you choose and wrote in the `publish.password` file.
 Then fill, the URI field with something like "rtsp://public-ip-of-the-wowza-server:1935/live/test".
 Finally, press "start". The form will be saved in the SharedPreferences of the app, so you won't have to fill it anymore.
 
