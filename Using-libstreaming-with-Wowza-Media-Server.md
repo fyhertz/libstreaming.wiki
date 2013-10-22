@@ -80,7 +80,7 @@ cd /usr/local/WowzaMediaServer
 sudo mkdir applications/live
 ```
 
-And a another directory called **live** in your **[wowza-install-dir]/conf/applications** directory:
+And another directory called **live** in your **[wowza-install-dir]/conf/applications** directory:
 
 ```bash
 cd /usr/local/WowzaMediaServer/conf/applications
@@ -102,6 +102,8 @@ sudo wget http://www.wowza.com/downloads/tutorials/live/Application.xml
 The RTSP server of Wowza can be configured to require user authentication. By default, it is configured to require user authentication to publish a stream, but not to play one. The example 3 will need this login and password pair to successfully stream to Wowza. That is why you have to add one in the [install-dir]/conf/admin.password file.
 
 You can also choose to disable user authentication to publish a stream. To do that, replace **digest** with **none** in your `live/Application.xml` in this field:
+
+**Note: as of libstreaming 3.0, only digest authentication is the onlys authentication scheme supported by the RTSP client.**
 
 ```xml
 <PublishMethod>digest</PublishMethod>
