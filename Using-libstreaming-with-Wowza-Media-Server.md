@@ -139,4 +139,4 @@ Finally, press the "Start" button, you should then see/hear the stream from your
 
 # The example 3 in action
 
-![Demonstration](http://dallens.fr/majorkernelpanic/libstreaming/DemonstrationExample3.png "The example 3 in action")
+![Demonstration](http://dallens.fr/majorkernelpanic/libstreaming/DemonstrationExample32.png "The example 3 in action")
