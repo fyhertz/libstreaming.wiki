@@ -1,5 +1,5 @@
 
-Protocols involved in libstreaming include RTSP, SDP, RTP and RTCP over UDP and RTMP. Each of those has a precise role to fulfill. It can be a little difficult at first to understand how they work and what they actually do, so here are some explanations that I hope will help some folks out there :)
+Protocols involved in libstreaming include RTSP, SDP, RTP and RTCP. Here is a small introduction to those protocol that describes what they do and how they rely on each other.
 
 ## The RTSP protocol
 

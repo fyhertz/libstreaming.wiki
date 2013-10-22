@@ -10,13 +10,13 @@ The app [example 3](https://github.com/fyhertz/libstreaming-examples#example-3),
 
 ## Prerequisites
 
-* You will need a fresh install of a Wowza Media Server, this tutorial won't cover the installation of the Wowza Media Server, but don't worry folks at Wowza have written pretty [detailled tutorials about that](http://www.wowza.com/forums/content.php?217-Quick-Start-Guide). 
-* You will also need an HTTP server like Apache 2, it will serve a page containing the flash player to play the stream.
+* You will need a fresh install of a Wowza Media Server, this tutorial won't cover the installation of the Wowza Media Server, but don't worry, folks at Wowza have written pretty [detailled tutorials about that](http://www.wowza.com/forums/content.php?217-Quick-Start-Guide). 
+* You will also need an HTTP server like Apache 2, it will serve a page containing the flash player that will play the stream.
 * Those two servers should obviously be accessible from the web, and could be running on the same computer.
-* Some basic knowledge about how to build an Android app. You will need the Android SDK for the API level 18, and the [ADT (Android Developer Tools)](http://developer.android.com/sdk/index.html) (adb, the SDK manager, etc.). 
-* An Android powered device running at least Android 4 (Ice Cream Sandwich).
+* Some basic knowledge about how to build an Android app. You will need the Android SDK of the API level 18, and the [ADT (Android Developer Tools)](http://developer.android.com/sdk/index.html) (adb, the SDK manager, etc.). 
+* An Android powered device running at least Android 4 (Ice Cream Sandwich, api level 14).
 
-# Four steps to use the example 3
+# Four steps to use the example 3 with Wowza
 
 ## Step 1 - Compilation of the example 3
 
