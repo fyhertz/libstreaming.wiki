@@ -73,12 +73,20 @@ adb install bin/MainActivity-debug.apk
 
 ### 1 - Create a Wowza *application*
 
-First, we need to create a Wowza *application* that we will call **live**. We are actually going to install one of the sample applications presented [here](http://www.wowza.com/forums/content.php?38). To do that, **start by creating a folder called "live" in your [install-dir]/applications folder**:
+First, we need to create a Wowza *application* that we will call **live**. We are actually going to install one of the sample applications presented [here](http://www.wowza.com/forums/content.php?38). To do that, **start by creating a folder called "live" in your [wowza-install-dir]/applications folder**:
 
 ```bash
-cd /usr/local/WowzaMediaServer/applications
+cd /usr/local/WowzaMediaServer
+sudo mkdir applications/live
+```
+
+And a another directory called **live** in your **[wowza-install-dir]/conf/applications** directory:
+
+```bash
+cd /usr/local/WowzaMediaServer/conf/applications
 sudo mkdir live
 ```
+
 
 Then, download and copy [this file](http://www.wowza.com/downloads/tutorials/live/Application.xml) in the "live" directory. On most Linux distributions, you can simply do that:
 
@@ -140,7 +148,7 @@ adb -d logcat net.majorkernelpanic.example3:V *:S
 
 ### 1 - Install the demo site on the HTTP server
 
-First, copy the "web" directory in libstreaming-examples/example3/ in a directory accessible from the HTTP server (on most distribution the root directory served by Apache 2 **/var/www**). This is where you will want to copy the "web" directory.
+First, copy the "web" directory in libstreaming-examples/example3/ in a directory accessible from the HTTP server. On most distribution the root directory served by Apache 2 is **/var/www**. This is where you will want to copy the "web" directory.
 
  **Some remarks:**
 
