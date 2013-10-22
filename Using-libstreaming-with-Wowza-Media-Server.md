@@ -1,3 +1,20 @@
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Introduction](#introduction)
+	- [Goal](#goal)
+	- [Prerequisites](#prerequisites)
+- [Four steps to use the example 3 with Wowza](#four-steps-to-use-the-example-3-with-wowza)
+	- [Step 1 - Compilation of the example 3](#step-1---compilation-of-the-example-3)
+	- [Step 2 - Configuration of the Wowza Media Server](#step-2---configuration-of-the-wowza-media-server)
+		- [1 - Create a Wowza *application*](#1---create-a-wowza-application)
+		- [2 - Set a password for the RTSP server of Wowza](#2---set-a-password-for-the-rtsp-server-of-wowza)
+		- [3 - Restart your Wowza Media Server](#3---restart-your-wowza-media-server)
+	- [Step 3 - Streaming to the Wowza Media Server](#step-3---streaming-to-the-wowza-media-server)
+	- [Step 4 - Reception of the stream in the flash player](#step-4---reception-of-the-stream-in-the-flash-player)
+		- [1 - Install the demo site on the HTTP server](#1---install-the-demo-site-on-the-http-server)
+		- [2 - Browse the demo site](#2---browse-the-demo-site)
+- [The example 3 in action](#the-example-3-in-action)
+
 # Introduction
 
 ## Goal
