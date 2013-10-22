@@ -2,19 +2,17 @@
 
 ## Goal
 
-The goal here is to be able to stream audio/video from an Android powered device running Android 4 or more recent to a Wowza Media Server, and to forward this stream to multiple clients. The stream will be available for clients to see through a web page containing an embedded flash player, [JWPlayer](http://www.longtailvideo.com/jw-player/about/).
+The goal here is to be able to stream audio/video from an Android powered device running Android 4, or more recent, to a Wowza Media Server. The stream will be available for clients to see through a web page containing an embedded flash player, [JWPlayer](http://www.longtailvideo.com/jw-player/about/).
 
-The [example 3](https://github.com/fyhertz/libstreaming-examples#example-3) uses AAC for audio compression and H.264 for video compression because those are well supported by Wowza and flash players.
+The app [example 3](https://github.com/fyhertz/libstreaming-examples#example-3), which is a simple user interface built around libstreaming, will be used here to stream AAC encoded audio and H.264 encoded video to Wowza.
 
-I have tried to make this tutorial as accessible as possible, even to readers that may not have a very good knowledge of protocols involved in streaming, so I may sometimes say things that you will find obvious :)
-
-**If your are not comfortable with the set of protocols that are involved here (RTSP, RTP, RTCP, SDP, RTMP), you may be interested in [this page of the wiki !](Short introduction to the set of protocols involved in libstreaming).**
+**If your are not comfortable with the set of protocols that are involved here (RTSP, RTP, RTCP, SDP, RTMP), you may be interested in [this page of the wiki](Short introduction to the set of protocols involved in libstreaming).**
 
 ## Prerequisites
 
-* You will need a fresh install of a Wowza Media Server, this tutorial won't cover the installation of the Wowza Media Server, but don't worry folks at wowza have written pretty [detailled tutorials about that](http://www.wowza.com/forums/content.php?217-Quick-Start-Guide). 
-* You will also need an HTTP server like apache2, it will serve a page containing the flash player to play the stream.
-* Those two servers should obviously be accessible from the web, and can me running on the same computer.
+* You will need a fresh install of a Wowza Media Server, this tutorial won't cover the installation of the Wowza Media Server, but don't worry folks at Wowza have written pretty [detailled tutorials about that](http://www.wowza.com/forums/content.php?217-Quick-Start-Guide). 
+* You will also need an HTTP server like Apache 2, it will serve a page containing the flash player to play the stream.
+* Those two servers should obviously be accessible from the web, and could be running on the same computer.
 * Some basic knowledge about how to build an Android app. You will need the Android SDK for the API level 18, and the [ADT (Android Developer Tools)](http://developer.android.com/sdk/index.html) (adb, the SDK manager, etc.). 
 * An Android powered device running at least Android 4 (Ice Cream Sandwich).
 
@@ -58,7 +56,7 @@ adb install bin/MainActivity-debug.apk
 
 ### 1 - Create the live Wowza application
 
-First, we need to create a Wowza application that we will call **live**, we are actually going to install one of the sample application presented [here](http://www.wowza.com/forums/content.php?38). To do that, *start by creating a folder called live in your [install-dir]/applications folder:
+First, we need to create a Wowza application that we will call **live**, we are actually going to install one of the sample application presented [here](http://www.wowza.com/forums/content.php?38). To do that, **start by creating a folder called live in your [install-dir]/applications folder**:
 
 ```bash
 cd /usr/local/WowzaMediaServer/applications
@@ -103,7 +101,7 @@ Fill the field login and password with the username and password you choose and 
 Then fill, the URI field with something like "rtsp://public-ip-of-the-wowza-server:1935/live/test".
 Finally, press "start". The form will be saved in the SharedPreferences of the app, so you won't have to fill it anymore.
 
-**If you see an error saying "failed to connect to blablabla", it means that your Wowza Media Server is not visible from your phone. Here is what you should try:
+**If you see an error saying "failed to connect to blablabla", it means that your Wowza Media Server is not visible from your phone**. Here are some things you could try to find the issue:
 
 * Check that you can ping the ip of your Wowza Media Server from your phone, the command ping exists on android, all you have to do is to install [this app](https://play.google.com/store/apps/details?id=jackpal.androidterm) for example and write that in the terminal:
 
