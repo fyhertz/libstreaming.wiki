@@ -98,12 +98,9 @@ sudo service WowzaMediaServer restart
 
 ## Step 3 - Streaming to the Wowza Media Server
 
-Start the app called "example3" on your phone. Normally, you should see the video from the front camera of the phone.
-
+Start the app called "example3" on your phone. Normally, you should see the video from the front camera of the phoneas soon as the app starts. 
 Fill the field login and password with the username and password you choose and wrote in the publish.password file.
-
 Then fill, the URI field with something like "rtsp://public-ip-of-the-wowza-server:1935/live/test".
-
 Finally, press "start". The form will be saved in the SharedPreferences of the app, so you won't have to fill it anymore.
 
 ** If you see an error saying "failed to connect to blablabla", it means that your Wowza Media Server is not visible from your phone. Here is what you should try:
@@ -130,7 +127,7 @@ adb -d logcat net.majorkernelpanic.example3:V *:S
 
 First, copy the "web" directory in libstreaming-examples/example3/ somewhere accessible through a HTTP server, for example, on most distribution the root directory served by Apache 2 on Linux is **/var/www**. This is where you will want to copy the "web" directory. 
 
-**Some remarks: **
+** Some remarks: **
 
  * This HTTP server can be running on any computer as long as the Wowza Media Server is visible from it, it does not have to run on the same computer as Wowza. 
 
