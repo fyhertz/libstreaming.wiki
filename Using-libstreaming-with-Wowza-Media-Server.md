@@ -103,11 +103,11 @@ The RTSP server of Wowza can be configured to require user authentication. By de
 
 You can also choose to disable user authentication to publish a stream. To do that, replace **digest** with **none** in your `live/Application.xml` in this field:
 
-**Note: as of libstreaming 3.0, only digest authentication is the onlys authentication scheme supported by the RTSP client.**
-
 ```xml
 <PublishMethod>digest</PublishMethod>
 ```
+
+**Note: as of libstreaming 3.0, only digest authentication is the onlys authentication scheme supported by the RTSP client.**
 
 ### 3 - Restart your Wowza Media Server
 
