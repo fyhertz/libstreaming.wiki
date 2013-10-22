@@ -74,9 +74,9 @@ sudo wget http://www.wowza.com/downloads/tutorials/live/Application.xml
 
 ### 2 - Set a password for the RTSP server of Wowza
 
-The RTSP server of Wowza can be configured to requiere user authentication, by default, it is configured to requiere user authentication to publish a stream but not to play one. The example 3 will need this login and password pair to successfully stream to Wowza. That is why you have to add one in the [install-dir]/conf/admin.password file.
+The RTSP server of Wowza can be configured to require user authentication. By default, it is configured to require user authentication to publish a stream, but not to play one. The example 3 will need this login and password pair to successfully stream to Wowza. That is why you have to add one in the [install-dir]/conf/admin.password file.
 
-You can also choose to disable user authentication to publish a stream, to do that replace **digest** with **none** in your `live/Application.xml` in this field:
+You can also choose to disable user authentication to publish a stream. To do that, replace **digest** with **none** in your `live/Application.xml` in this field:
 
 ```xml
 <PublishMethod>digest</PublishMethod>
@@ -84,7 +84,7 @@ You can also choose to disable user authentication to publish a stream, to do th
 
 ### 3 - Restart your Wowza Media Server
 
-Finally, you need to restart Wowza
+Finally, you need to restart Wowza.
 
 On Ubuntu/Debian:
 
@@ -96,14 +96,14 @@ sudo service WowzaMediaServer restart
 
 ## Step 3 - Streaming to the Wowza Media Server
 
-Start the app called "example3" on your phone. Normally, you should see the video from the front camera of the phoneas soon as the app starts. 
-Fill the field login and password with the username and password you choose and wrote in the `publish.password` file.
-Then fill, the URI field with something like "rtsp://public-ip-of-the-wowza-server:1935/live/test".
+Start the app called "example3" on your phone. Normally, you should see the video from the front camera of the phone as soon as the app starts. 
+Fill the fields login and password with the username and password you chose earlier in the `publish.password` file.
+Then fill the URI field with something like "rtsp://public-ip-of-the-wowza-server:1935/live/test".
 Finally, press "start". The form will be saved in the SharedPreferences of the app, so you won't have to fill it anymore.
 
 **If you see an error saying "failed to connect to blablabla", it means that your Wowza Media Server is not visible from your phone**. Here are some things you could try to find the issue:
 
-* Check that you can ping the ip of your Wowza Media Server from your phone, the command ping exists on android, all you have to do is to install [this app](https://play.google.com/store/apps/details?id=jackpal.androidterm) for example and write that in the terminal:
+* Check that you can ping the IP of your Wowza Media Server from your phone. The command `ping` exists on Android, all you have to do is to install [this app](https://play.google.com/store/apps/details?id=jackpal.androidterm) for example, and write that in the terminal:
 
 ```bash
 ping ip-address-of-wowza
@@ -111,9 +111,9 @@ ping ip-address-of-wowza
 
 If that doesn't work, you may have connection issues, firewall issues or NAT issues.
 
-* Check the firewall configuration of the server that hosts Wowza, it should be configured to allow incoming TCP connections to the port 1935 (the port used by default by Wowza, if you changed it, then of course you need to configure your firefall accordingly). **Incoming connection from the outside is something that a computer running Windows may forbid by default, so be carefull if you use windows.**
+* Check the firewall configuration of the server that hosts Wowza: it should be configured to allow incoming TCP connections to the port 1935 which is the port used by default by Wowza (if you changed it, then of course you need to configure your firefall accordingly). **Incoming connection from the outside is something that a computer running Windows may forbid by default, so be carefull if you use Windows.**
 
-* You can use logcat to debug the app and libstreaming:
+* You can use `logcat` to debug the app and libstreaming:
 
 ```bash
 adb -d logcat net.majorkernelpanic.example3:V *:S
@@ -121,9 +121,9 @@ adb -d logcat net.majorkernelpanic.example3:V *:S
 
 ## Step 4 - Reception of the stream in the flash player
 
-### 1 - Install the demo site on a HTTP server
+### 1 - Install the demo site on the HTTP server
 
-First, copy the "web" directory in libstreaming-examples/example3/ somewhere accessible through a HTTP server, for example, on most distribution the root directory served by Apache 2 on Linux is **/var/www**. This is where you will want to copy the "web" directory. 
+First, copy the "web" directory in libstreaming-examples/example3/ in a directory accessible from the HTTP server (on most distribution the root directory served by Apache 2 **/var/www**). This is where you will want to copy the "web" directory.
 
  **Some remarks:**
 
