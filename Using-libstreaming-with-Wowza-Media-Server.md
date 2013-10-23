@@ -140,11 +140,7 @@ If that doesn't work, you may have connection issues, firewall issues or NAT iss
 
 * Check the firewall configuration of the server that hosts Wowza: it should be configured to allow incoming TCP connections to the port 1935 which is the port used by default by Wowza (if you changed it, then of course you need to configure your firefall accordingly). **Incoming connection from the outside is something that a computer running Windows may forbid by default, so be carefull if you use Windows.**
 
-* You can use `logcat` to debug the app and libstreaming:
-
-```bash
-adb -d logcat net.majorkernelpanic.example3:V *:S
-```
+* You will find plenty of useful logs in `logcat`.
 
 ## Step 4 - Reception of the stream in the flash player
 
