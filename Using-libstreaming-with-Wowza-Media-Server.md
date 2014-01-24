@@ -80,10 +80,10 @@ cd /usr/local/WowzaMediaServer
 sudo mkdir applications/live
 ```
 
-And another directory called **live** in your **[wowza-install-dir]/conf/applications** directory:
+And another directory called **live** in your **[wowza-install-dir]/conf/** directory:
 
 ```bash
-cd /usr/local/WowzaMediaServer/conf/applications
+cd /usr/local/WowzaMediaServer/conf/
 sudo mkdir live
 ```
 
